@@ -6,6 +6,6 @@
 - 支持中英文互译，翻译效果很不错，响应速度快
 - 实时流式翻译，自动识别语种
 
-[下载链接]()
+[下载链接](https://github.com/bashigestudio/MiniTranslate/releases)
 
 ![MiniTranslate](minitranslate.jpg)
