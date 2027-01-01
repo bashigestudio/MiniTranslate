@@ -1,4 +1,4 @@
-<img width="1276" height="723" alt="图片" src="https://github.com/user-attachments/assets/fbbcae85-9a48-4e23-a120-71fa452a1260" />## MiniTranslate 一款内置神经翻译引擎的绿色单文件中英文翻译器
+# MiniTranslate 一款内置神经翻译引擎的绿色单文件中英文翻译器
 
 - 绿色单文件，免安装，打开就能用
 - 内置传统神经翻译引擎，非时下流行的大语言模型LLM
